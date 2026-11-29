@@ -2,7 +2,7 @@ name: Update Open Source Contributions
 
 on:
   schedule:
-    - cron: '0 3 * * *'   # nightly at 03:00 UTC
+    - cron: '12 3 * * 1'
   workflow_dispatch: {}
 
 permissions:
